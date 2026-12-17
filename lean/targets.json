@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-012737-AB66-TuranThreeUniformCliqueDensities",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "c21f12cb35f9de4094c4a617a98698c114a387b971a9a226cccb032a13372944",
+      "source": {
+        "revision": "eee6ebba29971c1933289f665e97214d9d02e439",
+        "path": "README.md",
+        "sha256": "af963d8b091798aabac6d65996728e727ef2becc878321dd99276952aef16aab",
+        "authors": [
+          "Pál Turán"
+        ],
+        "locator": "Keevash, Hypergraph Turán Problems, Section 9, manuscript p. 26, paragraph beginning “More generally, Turán conjectured”. The clique order is one greater than Keevash’s parameter.",
+        "prior_credit": "Pál Turán proposed the formula. Peter Keevash and Dhruv Mubayi gave a directed-cycle construction attaining its right-hand side asymptotically from below."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each integer $k\\ge 4$, let $K_k^{(3)}$ be the complete three-uniform hypergraph on $k$ vertices. Let $\\operatorname{ex}_3(n,K_k^{(3)})$ be the maximum edge count among three-uniform hypergraphs on $n$ vertices containing no copy of $K_k^{(3)}$. Does Turán’s formula hold for every such clique order?\n\n$$\\lim_{n\\to\\infty}\\frac{\\operatorname{ex}_3(n,K_k^{(3)})}{\\binom{n}{3}}=1-\\frac{4}{(k-1)^2}$$",
+          "title": "Turán’s density formula for complete three-uniform hypergraphs",
+          "value": "This tests an explicit formula for every clique order at uniformity three."
+        },
+        "zh": {
+          "statement": "对每个整数 $k\\ge 4$，设 $K_k^{(3)}$ 为 $k$ 点完全 $3$ 均匀超图。记 $\\operatorname{ex}_3(n,K_k^{(3)})$ 为 $n$ 个顶点上不含 $K_k^{(3)}$ 的 $3$ 均匀超图的最大边数。对每个这样的顶点数，Turán 猜测的公式是否成立？\n\n$$\\lim_{n\\to\\infty}\\frac{\\operatorname{ex}_3(n,K_k^{(3)})}{\\binom{n}{3}}=1-\\frac{4}{(k-1)^2}$$",
+          "title": "Turán 关于完全三均匀超图的密度公式",
+          "value": "该命题用一个显式公式检验三均匀情形下各个禁完全超图的极限密度。"
+        }
+      }
+    }
+  }
 }
